@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "azerai-plugins-shell"
+version = "5.0.0"
+description = "**AzerAI Shell Plugin** - Shell Əmrləri İcra Plugin"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "AzerStudio Dev", email = "Info.AzerStudioDev@gmail.com"}
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: Microsoft :: Windows :: Windows 10",
+    "Operating System :: Microsoft :: Windows :: Windows 11",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Operating System :: MacOS :: MacOS X",
+]
+keywords = ["azer", "azer ai", "azerai", "plugins", "ai", "azerbaijani", "shell", "command", "terminal"]
+requires-python = ">=3.8"
+
+dependencies = [
+    "livekit-agents"
+]
+
+[project.urls]
+Homepage = "https://github.com/AzerStudio-Dev/AzerAI-Plugins-Shell"
+Repository = "https://github.com/AzerStudio-Dev/AzerAI-Plugins-Shell"
+Issues = "https://github.com/AzerStudio-Dev/AzerAI-Plugins-Shell/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["azerai_plugins_shell*"]
+
+[tool.setuptools.package-data]
+azerai_plugins_shell = ["*.txt", "*.md"]
